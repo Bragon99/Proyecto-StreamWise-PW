@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\models\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:models\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\igeneroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\igeneroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\ifavoritoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\ifavoritoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\icontenidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\icontenidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\icalificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\icalificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\generoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\generoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\favoritoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\favoritoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\contenidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\contenidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\services\\calificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:services\\calificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\models\\favorito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:models\\favorito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\models\\contenido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:models\\contenido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\dtos\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:dtos\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\dtos\\generodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:dtos\\generodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\dtos\\favoritodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:dtos\\favoritodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\dtos\\contenidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:dtos\\contenidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\dtos\\calificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:dtos\\calificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\controllers\\generoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:controllers\\generoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\controllers\\favoritoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:controllers\\favoritoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\controllers\\contenidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:controllers\\contenidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|c:\\users\\ivanov\\downloads\\proyecto full-stack pw (2)\\proyecto full-stack pw\\proyecto full-stack pw\\backend mfa\\backend pw\\controllers\\calificacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42908B8A-3BEC-4CA4-9A43-E5D9C6F1A7B7}|U2-ProyectoBackend.csproj|solutionrelative:controllers\\calificacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2d7728c2-de0a-45b5-99aa-89b609dfde73}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:46:28.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T06:04:09.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "Services\\UsuarioService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAwwDUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:46:01.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\IUsuarioService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IUsuarioService.cs",
+              "RelativeToolTip": "Services\\IUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:52.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IGeneroService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IGeneroService.cs",
+              "RelativeDocumentMoniker": "Services\\IGeneroService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IGeneroService.cs",
+              "RelativeToolTip": "Services\\IGeneroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:50.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IFavoritoService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IFavoritoService.cs",
+              "RelativeDocumentMoniker": "Services\\IFavoritoService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IFavoritoService.cs",
+              "RelativeToolTip": "Services\\IFavoritoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:44.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calificacion.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Calificacion.cs",
+              "RelativeDocumentMoniker": "Models\\Calificacion.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Calificacion.cs",
+              "RelativeToolTip": "Models\\Calificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:44:49.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IContenidoService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IContenidoService.cs",
+              "RelativeDocumentMoniker": "Services\\IContenidoService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\IContenidoService.cs",
+              "RelativeToolTip": "Services\\IContenidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:43.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICalificacionService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\ICalificacionService.cs",
+              "RelativeDocumentMoniker": "Services\\ICalificacionService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\ICalificacionService.cs",
+              "RelativeToolTip": "Services\\ICalificacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:36.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GeneroService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\GeneroService.cs",
+              "RelativeDocumentMoniker": "Services\\GeneroService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\GeneroService.cs",
+              "RelativeToolTip": "Services\\GeneroService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:33.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FavoritoService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\FavoritoService.cs",
+              "RelativeDocumentMoniker": "Services\\FavoritoService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\FavoritoService.cs",
+              "RelativeToolTip": "Services\\FavoritoService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:27.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CalificacionService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\CalificacionService.cs",
+              "RelativeDocumentMoniker": "Services\\CalificacionService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\CalificacionService.cs",
+              "RelativeToolTip": "Services\\CalificacionService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:15.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:05.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Genero.cs",
+              "RelativeDocumentMoniker": "Models\\Genero.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Genero.cs",
+              "RelativeToolTip": "Models\\Genero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:45:03.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Favorito.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Favorito.cs",
+              "RelativeDocumentMoniker": "Models\\Favorito.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Favorito.cs",
+              "RelativeToolTip": "Models\\Favorito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:44:58.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContenidoService.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\ContenidoService.cs",
+              "RelativeDocumentMoniker": "Services\\ContenidoService.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Services\\ContenidoService.cs",
+              "RelativeToolTip": "Services\\ContenidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T07:53:44.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\LoginResponseDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginResponseDTO.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\LoginResponseDTO.cs",
+              "RelativeToolTip": "DTOs\\LoginResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:44:42.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\LoginRequestDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginRequestDTO.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\LoginRequestDTO.cs",
+              "RelativeToolTip": "DTOs\\LoginRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:44:40.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GeneroDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\GeneroDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\GeneroDTO.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\GeneroDTO.cs",
+              "RelativeToolTip": "DTOs\\GeneroDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:44:39.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FavoritoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\FavoritoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\FavoritoDTO.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\FavoritoDTO.cs",
+              "RelativeToolTip": "DTOs\\FavoritoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:44:37.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Contenido.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Contenido.cs",
+              "RelativeDocumentMoniker": "Models\\Contenido.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Models\\Contenido.cs",
+              "RelativeToolTip": "Models\\Contenido.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvx0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:49:11.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CalificacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\CalificacionDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\CalificacionDTO.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\CalificacionDTO.cs",
+              "RelativeToolTip": "DTOs\\CalificacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:44:31.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\UsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\UsuarioDTO.cs",
+              "RelativeToolTip": "DTOs\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:31:47.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwEEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:42:48.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:42:30.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GenerosController.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\GenerosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GenerosController.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\GenerosController.cs",
+              "RelativeToolTip": "Controllers\\GenerosController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:42:27.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ContenidoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\ContenidoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ContenidoDTO.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\DTOs\\ContenidoDTO.cs",
+              "RelativeToolTip": "DTOs\\ContenidoDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:50:25.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FavoritosController.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\FavoritosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FavoritosController.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\FavoritosController.cs",
+              "RelativeToolTip": "Controllers\\FavoritosController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:41:04.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CalificacionesController.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\CalificacionesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CalificacionesController.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\CalificacionesController.cs",
+              "RelativeToolTip": "Controllers\\CalificacionesController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T07:50:31.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ContenidosController.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\ContenidosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContenidosController.cs",
+              "ToolTip": "C:\\Users\\Ivanov\\Downloads\\Proyecto Full-Stack PW (2)\\Proyecto Full-Stack PW\\Proyecto Full-Stack PW\\Backend MFA\\Backend PW\\Controllers\\ContenidosController.cs",
+              "RelativeToolTip": "Controllers\\ContenidosController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwDQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T07:49:47.024Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@U2_ProyectoBackend_HostAddress = http://localhost:5218
+
+GET {{U2_ProyectoBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
